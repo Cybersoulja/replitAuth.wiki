@@ -1,3 +1,3 @@
-Welcome to the replitAuth wiki!
+# Welcome to the replitAuth wiki!
 
 
